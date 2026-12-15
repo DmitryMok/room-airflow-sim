@@ -1,0 +1,6 @@
+{
+  "name": "АэроКонвекция",
+  "description": "Интерактивный симулятор конвекции, вентиляции, движения воздушных потоков и влажности в жилых помещениях.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
