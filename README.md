@@ -6,9 +6,17 @@
 **АэроКонвекция** — интерактивный 2D-симулятор движения воздуха, тепла и влажности в разрезе комнаты прямо в браузере. Ставьте окна, радиаторы, дровяную печь, вытяжку, душ или включайте летнее солнце — и наблюдайте, как реально ведут себя потоки, стены и точка росы.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="Живая симуляция конвекции воздуха в комнате" width="760" />
+  <a href="https://dmitrymok.github.io/room-airflow-sim/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80-%D0%9F%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-0284C7?style=for-the-badge" alt="Открыть живой симулятор" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dmitrymok.github.io/room-airflow-sim/">
+    <img src="docs/demo.gif" alt="Живая симуляция конвекции воздуха в комнате" width="760" />
+  </a>
   <br />
-  <sub><a href="docs/demo.mp4">Открыть пример видео в полном качестве (MP4)</a></sub>
+  <sub>Нажмите на анимацию, чтобы открыть симулятор · <a href="docs/demo.mp4">Видео в полном качестве (MP4)</a></sub>
 </p>
 
 ---
@@ -40,7 +48,11 @@
 
 ---
 
-## Запуск локально
+## Попробовать онлайн и локальный запуск
+
+**Онлайн-версия (без установки):** [dmitrymok.github.io/room-airflow-sim](https://dmitrymok.github.io/room-airflow-sim/)
+
+Для запуска локально:
 
 ```bash
 npm install
@@ -48,12 +60,3 @@ npm run dev
 ```
 
 Приложение откроется на `http://localhost:3000`.
-
-## Публикация рабочего симулятора на GitHub Pages
-
-Проект полностью клиентский (не требует сервера), и в репозитории уже настроен workflow `.github/workflows/deploy.yml`.
-
-Чтобы симулятор заработал прямо по ссылке GitHub Pages:
-1. Загрузите репозиторий на GitHub (ветка `main`).
-2. Откройте **Settings → Pages → Build and deployment → Source** и выберите **GitHub Actions**.
-3. После автоматической сборки (около минуты) симулятор откроется по адресу `https://<ваш-логин>.github.io/<имя-репозитория>/`.
